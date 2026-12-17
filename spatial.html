@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>spatial — jesseandriesse.info</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <main class="content">
+      <a class="site-title" href="index.html">jesseandriesse.info</a>
+
+      <p>selected spatial works, in collaboration with Paulina Koeleman</p>
+
+      <div class="slideshow">
+        <button class="arrow" id="prev" type="button" aria-label="previous image">
+          <img src="images/arrow-left.png" alt="">
+        </button>
+
+        <div class="stage">
+          <div class="zoomable">
+            <img id="slide" src="" alt="">
+            <span class="loupe" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="6.5"/><line x1="15" y1="15" x2="21" y2="21"/></svg></span>
+          </div>
+        </div>
+
+        <button class="arrow" id="next" type="button" aria-label="next image">
+          <img src="images/arrow-right.png" alt="">
+        </button>
+      </div>
+      <div class="counter" id="counter"></div>
+    </main>
+
+    <aside class="side">
+      <div class="logo">
+        <img class="star" src="images/star.png" alt="">
+        <img class="note" src="images/note.png" alt="">
+      </div>
+      <nav>
+        <ul>
+          <li><a href="info.html">info</a></li>
+          <li><a href="graphic.html">graphic</a></li>
+          <li><a href="spatial.html" class="active" aria-current="page">spatial</a></li>
+          <li><a href="visual-arts.html">visual arts</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+  <script>
+    // Add your slideshow images here, in order.
+    // Upload the files to the folder images/spatial/ and list their names below.
+    var slides = [
+      "images/spatial/11.jpeg",
+      "images/spatial/12.jpeg",
+      "images/spatial/13.jpeg",
+      "images/spatial/14.JPG",
+      "images/spatial/16.jpeg",
+      "images/spatial/17.JPG",
+      "images/spatial/18.jpeg",
+      "images/spatial/19.jpeg"
+    ];
+  </script>
+  <script src="slideshow.js"></script>
+</body>
+</html>

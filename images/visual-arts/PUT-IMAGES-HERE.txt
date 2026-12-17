@@ -1,0 +1,1 @@
+Put your slideshow images for the visual-arts page in this folder (01.jpg, 02.jpg, ...)
